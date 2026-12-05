@@ -1,0 +1,26 @@
+{
+  "name": "Vật Lý Toàn Cấp 6–12 • vatly.thanhtuan.click",
+  "short_name": "Vật Lý 6–12",
+  "description": "Nền tảng ôn tập Vật Lý 6–12 (1.032+ câu: Trắc nghiệm, Đúng/Sai, Trả lời ngắn), 19 thí nghiệm ảo, AI 5s.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f6f2e9",
+  "theme_color": "#d9411e",
+  "lang": "vi",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
